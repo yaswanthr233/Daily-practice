@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/yaswanthr233/Daily-practice/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0595-big-countries](https://github.com/yaswanthr233/Daily-practice/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/yaswanthr233/Daily-practice/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/yaswanthr233/Daily-practice/tree/master/1757-recyclable-and-low-fat-products) |
