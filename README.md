@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/yaswanthr233/Daily-practice/tree/master/0137-single-number-ii) |
+| [0190-reverse-bits](https://github.com/yaswanthr233/Daily-practice/tree/master/0190-reverse-bits) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/yaswanthr233/Daily-practice/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/yaswanthr233/Daily-practice/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/yaswanthr233/Daily-practice/tree/master/1757-recyclable-and-low-fat-products) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/yaswanthr233/Daily-practice/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
