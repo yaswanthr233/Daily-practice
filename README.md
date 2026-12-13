@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/yaswanthr233/Daily-practice/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yaswanthr233/Daily-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yaswanthr233/Daily-practice/tree/master/0540-single-element-in-a-sorted-array) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yaswanthr233/Daily-practice/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0905-sort-array-by-parity](https://github.com/yaswanthr233/Daily-practice/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/yaswanthr233/Daily-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/yaswanthr233/Daily-practice/tree/master/1089-duplicate-zeros) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/yaswanthr233/Daily-practice/tree/master/0014-longest-common-prefix) |
 | [0168-excel-sheet-column-title](https://github.com/yaswanthr233/Daily-practice/tree/master/0168-excel-sheet-column-title) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yaswanthr233/Daily-practice/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/yaswanthr233/Daily-practice/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [1903-largest-odd-number-in-string](https://github.com/yaswanthr233/Daily-practice/tree/master/1903-largest-odd-number-in-string) |
 ## Bit Manipulation
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/yaswanthr233/Daily-practice/tree/master/0001-two-sum) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yaswanthr233/Daily-practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yaswanthr233/Daily-practice/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [2540-minimum-common-value](https://github.com/yaswanthr233/Daily-practice/tree/master/2540-minimum-common-value) |
 ## Database
 |  |
