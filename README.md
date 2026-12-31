@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/yaswanthr233/Daily-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yaswanthr233/Daily-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/yaswanthr233/Daily-practice/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0875-koko-eating-bananas](https://github.com/yaswanthr233/Daily-practice/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/yaswanthr233/Daily-practice/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/yaswanthr233/Daily-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/yaswanthr233/Daily-practice/tree/master/1089-duplicate-zeros) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/yaswanthr233/Daily-practice/tree/master/0162-find-peak-element) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yaswanthr233/Daily-practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yaswanthr233/Daily-practice/tree/master/0540-single-element-in-a-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/yaswanthr233/Daily-practice/tree/master/0875-koko-eating-bananas) |
 | [2540-minimum-common-value](https://github.com/yaswanthr233/Daily-practice/tree/master/2540-minimum-common-value) |
 ## Backtracking
 |  |
